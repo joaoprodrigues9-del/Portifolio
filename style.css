@@ -1,0 +1,95 @@
+hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    height:90%;
+}
+
+
+.hero-text{
+    width:45%;
+}
+
+.subtitle{
+    color:#ff3d2e;
+    font-size:14px;
+    font-weight:bold;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+a:hover{
+    text-decoration: none;
+    color: red;
+}
+
+.hero-text h1{
+    margin-top:15px;
+
+    font-size:65px;
+    line-height:1.05;
+
+    color:#333;
+}
+
+.hero-text p{
+    margin-top:25px;
+
+    max-width:380px;
+
+    color:#888;
+    font-size:18px;
+}
+
+.buttons{
+    margin-top:30px;
+
+    display:flex;
+    gap:12px;
+}
+
+.btn-primary{
+    padding:10px 20px;
+
+    border:none;
+    border-radius:5px;
+
+    background:#bcbcbc;
+
+    cursor:pointer;
+}
+
+.btn-secondary{
+    padding:10px 20px;
+
+    border:1px solid #222;
+    border-radius:5px;
+
+    background:#fff;
+
+    cursor:pointer;
+}
+
+/* IMAGEM */
+
+.hero-image{
+    width:50%;
+    height:100%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background-image:url("/img/forma-cinza.png");
+    background-repeat:no-repeat;
+    background-position:right center;
+    background-size:contain;
+}
+
+.hero-image img{
+    width:420px;
+
+    position:relative;
+}
