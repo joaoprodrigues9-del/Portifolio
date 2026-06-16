@@ -1,65 +1,122 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfólio Andrade</title>
+    <title>Portfólio - Andrade</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
+    <header>
+        <p>Andrade</p>
+        <nav>
+            <ul>
+                <li><a href="resumo.html">Resumo</a></li>
+                <li><a href="#projetos">Curso</a></li>
+                <li><a href="#contatos">Eventos</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section>
+        <div class="info">
+            <p class="cargo">ALUNO DO SESI/SENAI</p>
+            <h1>
+                Olá, meu nome <br>
+                é Andrade
+            </h1>
+            <p class="descricao">
+                Sou andrade, aluno do SESI/SENAI,
+                faço ADS
+            </p>
 
-    <main class="container">
-
-        <header class="header">
-
-            <div class="logo">
-                Andrade
+            <div>
+                <button class="btn-projetos"><a href="">Projetos</a></button>
+                <button class="btn-ghost"><a href="">Linkedin</a></button>
             </div>
+        </div>
 
-            <nav class="menu">
-                <a href="#">Resumo</a>
-                <a href="#">Curso</a>
-                <a href="#">Eventos</a>
-            </nav>
+        <div>
+            <img  class="img-header" src="img/andrade.png" alt="Andrade">
+        </div>
+    </section>
 
-        </header>
-
-        <section class="hero">
-
-            <div class="hero-text">
-
-                <span class="subtitle">
-                    ALUNO DO SESI/SENAI
-                </span>
-
-                <h1>
-                    Olá, meu nome <br>
-                    é Andrade
-                </h1>
-
-                <p>
-                    Sou andrade, aluno do SESI/SENAI,
-                    faço ADS
+    <main id="projetos">
+        <h2>Projetos</h2>
+        <article>
+            <div class="info-projetos">
+                <h2>Card Pokémon</h2>
+                <p>Esse projeto foi legal de fazer porque foi de pokémon, e eu gosto de pokémon, mas demorou um pouco.
                 </p>
-
-                <div class="buttons">
-                    <button class="btn-primary">SESI</button>
-                    <button class="btn-secondary">SENAI</button>
-                </div>
-
+                <button class="btn-ghost2"><a href="ghost">Veja Mais</a></button>
+            </div>
+            <div>
+                <img class="img-projeto" src="/img/projeto1.png" alt=" Card pikachu">
             </div>
 
-            <div class="hero-image">
+        </article>
 
-                <div class="shape"></div>
-
-                <img src="img/andrade.png" alt="Andrade">
-
+        <article>
+            <div>
+                <img class="img-projeto" src="img/projeto2.png" alt="">
             </div>
+            <div class="info-projeto">
+                <h2>Layout RPG</h2>
+                <p>Esse aqui foi chatinho de fazer porque a gente ainda não sabia mexer muito bem no HTML/CSS.</p>
+                <button class="btn-ghost2"><a href="ghost">Veja Mais</a></button>
+            </div>
+        </article>
 
-        </section>
-
+        <article>
+            <div class="info-projetos">
+                <h2>Login Funcional</h2>
+                <p>Esse aqui foi meu primeiro layout que fiz os botões funcionarem, então eu gostei 
+                    demais dele.</p>
+                <button class="btn-ghost2"><a href="ghost">Veja Mais</a></button>
+            </div>
+            <div>
+                <img class="img-projeto" src="img/projeto3.png" alt="">
+            </div>
+        </article>
     </main>
 
+    <section id="contatos">
+        <h2>Contato</h2>
+
+        <form action="">
+            <fieldset>
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome">
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+
+                <label for="mensagem">Mensagem</label>
+                <input type="text" id="mensagem" name="mensagem">
+
+                <input type="submit">
+            </fieldset>
+        </form>
+
+        <footer>
+            <div>
+                <img src="img/instagram.png" alt="ícone instagram">
+                <img src="img/linkedin.png" alt="ícone linkedin">
+                <img src="img/email.png" alt="ícone email">
+            </div>
+            <p>Andrade 2026</p>
+        </footer>
+    </section>
+
 </body>
+
 </html>
